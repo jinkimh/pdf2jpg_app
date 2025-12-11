@@ -1,0 +1,57 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+  background: #f7f7f7;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+input[type="number"],
+input[type="text"],
+input[type="file"] {
+  display: block;
+  margin-top: 4px;
+}
+
+.btn {
+  margin-top: 20px;
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: none;
+  background: #007bff;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #0056b3;
+}
+
+.messages {
+  color: #b00020;
+  margin-bottom: 12px;
+}
+
+.note {
+  margin-top: 24px;
+  font-size: 0.9em;
+  color: #555;
+}
